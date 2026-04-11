@@ -6,7 +6,7 @@ from canvas import canvas
 
 class FinanceChart:
     def __init__(self, width: int, height: int, canvasConfig:dict, financeConfig:dict) -> None:
-        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="white")
+        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="grey")
         self.ticker = financeConfig['ticker']
         self.period = financeConfig['period']
         self.interval = financeConfig['interval']
@@ -51,6 +51,7 @@ class FinanceChart:
         text : str = ""
         
         curVal = self.df_finData['Close'].iloc[-1]
+        curOpen = self.df_finData['Open'].iloc[-1]
         maxVal = self.df_finData.select_dtypes(include=['number']).max().max()
         minVal = self.df_finData.select_dtypes(include=['number']).min().min()
         deltaVal = maxVal - minVal
@@ -60,9 +61,17 @@ class FinanceChart:
         diaHeight = yBase - yTop
         scaling = diaHeight / deltaVal if deltaVal != 0 else 1
 
-        text = self.title + ": " + f"{curVal:,.0f}".replace(',', '.')
+        #Header
+        text = self.title + " "
         self.canvas.addText(txt=text, ft="header", fillColor="black", position=(x,y))
-
+        
+        #sub header
+        x = x + self.canvas.getStrLength(text, "header")
+        y = y + self.canvas.getStrBasline("header") - self.canvas.getStrBasline("subheader")
+        text = f"${curVal:,.0f}".replace(',', '.')
+        text = text + " (" + f"{curVal/curOpen - 1:.1%}".replace(',', '.') + ")"
+        self.canvas.addText(txt=text, ft="subheader", fillColor="black", position=(x,y))
+        
         minTxt = f"{minVal:,.0f}".replace(',', '.')
         maxTxt = f"{maxVal:,.0f}".replace(',', '.')
         minValTxtWidth = self.canvas.getStrLength(minTxt, "body")
@@ -83,10 +92,14 @@ class FinanceChart:
         self.canvas.draw.line([(x, yTop), (x, yBase)], fill="black", width=1)
         
         diaWidth = self.canvas.width - x - margins
-        candleWidth = int(diaWidth / len(self.df_finData) - cdlSpace / 2)        
-        
+        candleWidth = diaWidth // len(self.df_finData) - cdlSpace
+        print(f"diaWidth: {diaWidth}, candleWidth: {candleWidth}")
+        xmax = (cdlSpace + candleWidth) * (len(self.df_finData) - 1)
+        print(f"diaWidth: {diaWidth}, candleWidth: {candleWidth}, xmax: {xmax}")
+
         i=0
         x0 = x + cdlSpace
+        print("length of self.df_finData):", len(self.df_finData))
         while i < len(self.df_finData):
             open = self.df_finData['Open'].iloc[i]
             close = self.df_finData['Close'].iloc[i]
@@ -113,9 +126,3 @@ class FinanceChart:
                 self.canvas.draw.line([(x + candleWidth // 2, yClose), (x + candleWidth // 2, yLow)], fill="black", width=1)
         
             i = i + 1
-        self.canvas.showImage()
-
-
-
-
-        

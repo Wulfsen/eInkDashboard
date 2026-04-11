@@ -1,0 +1,1042 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//91.205.124.21//NONSGML kigkonsult.se iCalcreator 2.41.71//
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+UID:37326362-3164-4033-a266-653761323633
+BEGIN:VEVENT
+UID:65633631-3439-4462-b738-363637666266
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260413
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:65626561-3534-4030-b032-303138343064
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260427
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:62393363-3362-4633-b062-326662393765
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260511
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:31323132-3562-4761-b832-643931623066
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260526
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:32373333-3461-4134-a461-303861356230
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260608
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:35623036-6330-4434-a235-613134626163
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260622
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61323837-3336-4631-a263-323564616237
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260706
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:38643734-3163-4662-a264-323866366665
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260720
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:34333064-3464-4533-a361-663765313134
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260803
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:63323032-6236-4662-a630-356236353831
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260817
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:32366135-3236-4139-b466-633632623034
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260831
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:31336637-6135-4535-a133-623931373937
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260914
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61633434-6166-4462-b139-663632363732
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260928
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61343033-3438-4462-b734-316133356637
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261012
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61646437-3935-4261-b866-343632636139
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261026
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66333437-6162-4531-b761-623234633630
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261109
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:65353864-3137-4466-b234-616564633533
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261123
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:39306266-3361-4830-b530-333936306366
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261207
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66336236-3738-4638-b565-373139356266
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261219
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Restabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:63633732-3933-4164-b331-633632323839
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260409
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:36326231-6331-4137-b636-666161653934
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260422
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:32333831-3661-4434-b461-613464626330
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260506
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:32623637-6435-4333-b738-666436663164
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260520
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:63663334-3334-4065-b037-633532623630
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260603
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:33643833-6631-4536-b164-326135353165
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260617
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:35386330-6139-4363-b436-633138323862
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260701
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:63383639-6137-4464-a433-626235333739
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260715
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66613866-6139-4666-a338-323564383439
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260729
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:36663565-3563-4333-b436-313837353839
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260812
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66376238-6232-4631-b366-353233393632
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260826
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61303339-3031-4561-b735-636234373064
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260909
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:62613063-3535-4664-b266-306132636535
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260923
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:31393132-3631-4930-a130-366633346531
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261007
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66316464-6133-4038-b938-386133326430
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261021
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66396664-3830-4363-b232-616535333736
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261104
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:39616464-3636-4237-b833-363865316538
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261118
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:30346263-3237-4234-a363-303339373762
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261202
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:38393539-3339-4965-b263-393766376330
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261216
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:30343436-6132-4565-b731-323461393264
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261230
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Bioabfall(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61346263-3863-4231-a664-326137656566
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260417
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:32373235-3932-4135-a338-623439646665
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260516
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:39353035-3233-4165-b635-623837633166
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260612
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:31616232-6163-4238-a431-303438323938
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260710
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:65363935-6439-4463-a234-343935623564
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260807
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:34323238-3839-4364-a664-393461666162
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260904
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:37303239-3938-4964-b463-393732613239
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261002
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:38306261-6265-4433-b166-376264323836
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261030
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:37356336-3466-4930-b935-316234623063
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261127
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61323231-3739-4561-a433-386134323366
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261224
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Papiertonne(monatlich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:63653233-3866-4565-a364-666330366237
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260410
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:35633835-6430-4265-b839-623731663965
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260423
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:37376436-3664-4562-a532-623235383939
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260507
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:37373331-6232-4062-b136-316361386438
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260521
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:65333132-3237-4564-b566-383536383538
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260604
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:61626433-3461-4832-b635-306639633330
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260618
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:66393630-3965-4533-a435-636433366633
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260702
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:32343039-3363-4535-b465-656437663737
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260716
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:64366430-3866-4936-a565-346339626566
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260730
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:33343666-3636-4131-b131-376230303364
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260813
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:63303762-6639-4634-b835-393066376365
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260827
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:38303835-6465-4466-b639-386166376631
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260910
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:34626537-6231-4636-a338-663063616463
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20260924
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:35373364-3864-4137-a663-646566343065
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261008
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:36376539-3637-4637-b431-643762633463
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261022
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:33373035-6530-4538-b438-396139373434
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261105
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:64613231-3631-4538-b534-616333336338
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261119
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:39343232-3831-4333-b838-623338656430
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261203
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:34343564-3464-4932-b537-343836633764
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261217
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:62336238-3934-4433-b365-303833646339
+DTSTAMP:20260405T191604Z
+DESCRIPTION:Abfuhrtermine und aktuelle Störungsmeldungen auf https://www.st
+ einburg.de/kreisverwaltung/informationen-der-fachaemter/amt-fuer-umweltsch
+ utz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+DTSTART;VALUE=DATE:20261231
+DURATION:P1D
+LOCATION:Bahrenfleth\, Alle anderen Straßen
+SUMMARY:Gelber Sack(14-täglich)
+TRANSP:TRANSPARENT
+URL:https://www.steinburg.de/kreisverwaltung/informationen-der-fachaemter/a
+ mt-fuer-umweltschutz/abfallwirtschaft/abfuhrtermine/muellabfuhr.html
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR

@@ -223,7 +223,3 @@ class Weather:
             self.canvas.addMultilineText(txt=text, ft="body", fillColor="black", position=(x, y), width=secWidth, anc="ma")
 
             i = i + 1
-
-
-        #self.canvas.addText(txt=text, ft="icons", fillColor="black", position=(self.canvas.width/2, self.canvas.height/2))
-        self.canvas.showImage()

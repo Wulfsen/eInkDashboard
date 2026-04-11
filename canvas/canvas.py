@@ -33,6 +33,13 @@ class Canvas:
         ascent, descent = font.getmetrics()
         return ascent + descent
 
+    def getStrBasline(self, fontName: str) -> int:
+        font = self.fonts[fontName]
+        ascent, descent = font.getmetrics()
+        return ascent
+
+    def addImage(self, image: Image, position: tuple[int, int]) -> None:
+        self.img.paste(image, position)
        
     def wrap_text_by_pixels(self, text: str, font: ImageFont, max_width: int) -> str:
         paragraphs = text.split('\n')
@@ -86,9 +93,6 @@ class Canvas:
                 txt = txt.replace(key, value)
 
         self.draw.multiline_text(position, txt, font=tempFont, fill=fillColor, align=align, anchor=anc)
-    
-    def getImage(self) -> Image:
-        return self.img
     
     def showImage(self) -> None:
         self.img.show()

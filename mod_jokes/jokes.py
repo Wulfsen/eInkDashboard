@@ -7,13 +7,13 @@ from canvas import canvas
 JOKE_FILE = "jokes.csv"
 
 class Jokes:
-    def __init__(self, width: int, height: int) -> None:
+    def __init__(self, width: int, height: int, canvasConfig: dict) -> None:
         self.filePath = os.getcwd()+"/mod_jokes/"+JOKE_FILE
         self.df_jokes = pd.read_csv(self.filePath)
         self.rdIdx = -1
         self.maxIdx = len(self.df_jokes.index)-1
-        self.canvas = canvas.Canvas(width, height, margins=10, bgcolor="white")
-        self.load_Fonts()
+        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="grey")
+        #self.load_Fonts()
 
     def load_Fonts(self) -> None:
         os_filePath = os.getcwd()
@@ -53,8 +53,7 @@ class Jokes:
             }
         position = self.canvas.width/2, self.canvas.height/2
         width = self.canvas.width - 2 * self.canvas.margins
-        self.canvas.addMultilineText(txt=joke, ft="RobotoLight12", fillColor="black", position=position, width=width, replaceStr=replaceStrDict, anc="mm")
-        self.canvas.showImage()
+        self.canvas.addMultilineText(txt=joke, ft="body", fillColor="black", position=position, width=width, replaceStr=replaceStrDict, anc="mm")
     
     # fr = canvas.Canvas(200, 100, bgcolor="white")
 
