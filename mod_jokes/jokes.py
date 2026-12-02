@@ -49,4 +49,4 @@ class Jokes:
 
         position = self.canvas.width/2, self.canvas.height/2
         width = self.canvas.width - 2 * self.canvas.margins
-        self.canvas.addMultilineText(txt=joke, ft="body", fillColor="black", position=position, width=width, replaceStr=self.replaceStrDict, anc="mm")
+        self.canvas.addMultilineText(txt=joke, ft="subheader", fillColor="black", position=position, width=width, replaceStr=self.replaceStrDict, anc="mm")
