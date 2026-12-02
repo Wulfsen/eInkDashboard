@@ -2,17 +2,18 @@ import os
 
 from PIL import Image
 from icalendar import Calendar
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 from canvas import canvas
 
 class TrashCalendar:
-    def __init__(self, width: int, height: int, canvasConfig: dict, trashConfig: dict) -> None:
+    def __init__(self, width: int, height: int, canvasConfig: dict, trashConfig: dict, isRed: bool = False) -> None:
         self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="white")
         self.trashConfig = trashConfig
         self.iconFolderPath: str = os.getcwd() + "/mod_trashCalendar/icons/"
         self.trashEvents: list = self.importICSfile(os.getcwd() + "/" + trashConfig['calendar'])
-        self.nextEventDt : datetime = None
-        self.nextEventText : str = None
+        self.nextEventDt : datetime = None #used to set icon
+        self.nextEventText : str = None #used to set icon
+        self.isRed : bool = isRed
 
     def setIcon(self, color: str) -> None:
         filename = self.identifyIcon(self.nextEventText)
@@ -68,9 +69,11 @@ class TrashCalendar:
         x : int = self.canvas.margins
         y : int = self.canvas.margins
         text : str = ""
+        needsHighlight : bool = False
+        textColor : str = "black"
 
         text = "Müll"
-        self.canvas.addText(txt=text, ft="header", fillColor="black", position=(x, y))
+        if not self.isRed: self.canvas.addText(txt=text, ft="header", fillColor="black", position=(x, y))
         y = y + self.canvas.getStrHeight("header")
 
         now = datetime.now(timezone.utc)
@@ -81,16 +84,25 @@ class TrashCalendar:
                 break
             #print events and set nextEvent to first event that is in the future
             if event[0] > now and counter < self.trashConfig['eventsToShow']:
-                if not updatedNextEvent:
+                if not updatedNextEvent: #ensures nextEvent is the first event that is in the future, not the last one
                     self.nextEventDt = event[0]
                     self.nextEventText = event[1]
                     updatedNextEvent = True
+                    needsHighlight = self.nextEventDt < now + timedelta(hours=24)
                 
-                #print(f"{event[0].strftime('%a %d.%m.%Y')} - {event[1]}")
                 text = f"{event[0].strftime('%a %d.%m.%Y')} - {event[1]}"
-                self.canvas.addText(txt=text, ft="body", fillColor="black", position=(x, y))
+
+                if self.isRed and needsHighlight:
+                    textColor = "red"
+                elif not self.isRed and needsHighlight:
+                    textColor = "white" #invisible text, will not be printed
+                else:
+                    textColor = "black"
+
+                self.canvas.addText(txt=text, ft="body", fillColor=textColor, position=(x, y))
+                
                 y = y + self.canvas.getStrHeight("body")
                 
                 counter += 1
         
-        self.setIcon("black")
+        self.setIcon(textColor)
