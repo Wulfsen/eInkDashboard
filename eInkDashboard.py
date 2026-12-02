@@ -83,6 +83,9 @@ def main()->None:
 
 
     while True:
+        db_black.eraseCanvas()
+        db_red.eraseCanvas()
+
         updateWeatherWidget(w)
         updateFinanceWidget(f1)
         updateFinanceWidget(f2)
@@ -104,8 +107,8 @@ def main()->None:
         db_black.draw.line([(f1_width,w_height),(f1_width,w_height+f1_height)], fill="black", width=1)
         db_black.draw.line([(0,w_height+f1_height),(EDP_WIDTH,w_height+f1_height)], fill="black", width=1)
         db_black.draw.line([(t_width,w_height+f1_height),(t_width,EDP_HEIGHT)], fill="black", width=1)
-        db_black.saveImage("black.bmp")
-        db_red.saveImage("red.bmp")
+        #db_black.saveImage("black.bmp")
+        #db_red.saveImage("red.bmp")
 
         epd.display(epd.getbuffer(db_black.img), epd.getbuffer(db_red.img))
         time.sleep(2)
