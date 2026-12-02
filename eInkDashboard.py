@@ -26,6 +26,7 @@ trashConfig = configData['trash']
 jokesConfig = configData['jokes']
 
 def updateWeatherWidget(w_wdg: weather.Weather) -> None:
+    w_wdg.canvas.eraseCanvas()
     w_wdg.fetch_weather_actual()
     w_wdg.fetch_weather_forecast()
     w_wdg.convert_forecast_to_dataframe()
@@ -33,13 +34,16 @@ def updateWeatherWidget(w_wdg: weather.Weather) -> None:
     w_wdg.print_weather_forecast(6) #6 days forecast
 
 def updateFinanceWidget(f_wdg: financeChart.FinanceChart) -> None:
+    f_wdg.canvas.eraseCanvas()
     f_wdg.fetch_finance_data()
     f_wdg.plot_candle_chart()
 
 def updateTrashWidget(t_wdg: trashCalendar.TrashCalendar) -> None:
+    t_wdg.canvas.eraseCanvas()
     t_wdg.printTrashCalendar()
 
 def updateJokesWidget(j_wdg: jokes.Jokes) -> None:
+    j_wdg.canvas.eraseCanvas()
     j_wdg.write_random_joke_on_canvas()
 
 def main()->None:
