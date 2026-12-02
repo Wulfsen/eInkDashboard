@@ -95,7 +95,7 @@ def main()->None:
     db.draw.line([(f1_width,w_height),(f1_width,w_height+f1_height)], fill="black", width=1)
     db.draw.line([(0,w_height+f1_height),(EDP_WIDTH,w_height+f1_height)], fill="black", width=1)
     db.draw.line([(t_width,w_height+f1_height),(t_width,EDP_HEIGHT)], fill="black", width=1)
-    db.showImage()
+    db.saveImage("black.bmp")
 
 if __name__ == '__main__':
     main()
