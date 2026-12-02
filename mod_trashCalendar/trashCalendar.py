@@ -17,7 +17,7 @@ class TrashCalendar:
 
     def setIcon(self, color: str) -> None:
         filename = self.identifyIcon(self.nextEventText)
-        print(f"Identified icon for next event '{self.nextEventText}': {filename}")
+        #print(f"Identified icon for next event '{self.nextEventText}': {filename}")
         icon = Image.open(self.iconFolderPath + filename)#.convert("RGBA")
         size = self.canvas.width if self.canvas.width < self.canvas.height else self.canvas.height
         size = size - self.canvas.margins * 2
@@ -41,7 +41,6 @@ class TrashCalendar:
                 if not isinstance(dtstart, datetime):
                     dtstart = datetime.combine(dtstart, datetime.min.time()).replace(tzinfo=timezone.utc)
 
-                
                 #check if dtstart has timezone info, if not set it to UTC
                 if dtstart.tzinfo is None:
                     dtstart = dtstart.replace(tzinfo=timezone.utc)
@@ -84,16 +83,23 @@ class TrashCalendar:
                 break
             #print events and set nextEvent to first event that is in the future
             if event[0] > now and counter < self.trashConfig['eventsToShow']:
+                needsHighlight = False
                 if not updatedNextEvent: #ensures nextEvent is the first event that is in the future, not the last one
                     self.nextEventDt = event[0]
                     self.nextEventText = event[1]
                     updatedNextEvent = True
                     needsHighlight = self.nextEventDt < now + timedelta(hours=24)
+                    if self.isRed and needsHighlight:
+                        self.setIcon("red")
+                    elif not self.isRed and not needsHighlight:
+                        self.setIcon("black")
                 
                 text = f"{event[0].strftime('%a %d.%m.%Y')} - {event[1]}"
 
                 if self.isRed and needsHighlight:
                     textColor = "red"
+                elif self.isRed and not needsHighlight:
+                    textColor = "white" #invisible text, will not be printed
                 elif not self.isRed and needsHighlight:
                     textColor = "white" #invisible text, will not be printed
                 else:
@@ -104,5 +110,3 @@ class TrashCalendar:
                 y = y + self.canvas.getStrHeight("body")
                 
                 counter += 1
-        
-        self.setIcon(textColor)
