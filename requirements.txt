@@ -1,0 +1,7 @@
+requests
+pandas
+Pillow
+icalendar
+yfinance
+gpiozero
+spidev; sys_platform == "linux"
