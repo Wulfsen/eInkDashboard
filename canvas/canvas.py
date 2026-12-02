@@ -8,10 +8,14 @@ class Canvas:
         self.width = width
         self.height = height
         self.margins = margins
+        self.bgcolor = bgcolor
         self.img = Image.new('L', (width, height), bgcolor)
         self.draw = ImageDraw.Draw(self.img)
         self.fonts = {}
         self.load_Fonts(fontConfig)
+
+    def eraseCanvas(self, bgcolor: str = "white") -> None:
+        self.draw.rectangle([(0, 0), (self.width, self.height)], fill=bgcolor)
     
     def addTTF(self, name:str, filePath: str, size: int) ->None:
         self.fonts[name] = ImageFont.truetype(filePath, size)
@@ -88,8 +92,10 @@ class Canvas:
 
         txt = self.wrap_text_by_pixels(txt, tempFont, width)
         
+        print(replaceStr)
         if replaceStr:
             for key, value in replaceStr.items():
+                print(f"Replacing '{key}' with '{value}' in text.")
                 txt = txt.replace(key, value)
 
         self.draw.multiline_text(position, txt, font=tempFont, fill=fillColor, align=align, anchor=anc)

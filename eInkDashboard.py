@@ -1,6 +1,9 @@
 import os
 import json
 import locale
+
+from waveshare_lib import epd7in5_V2
+
 from mod_jokes import jokes
 from mod_weather import weather
 from mod_financeChart import financeChart
@@ -19,6 +22,24 @@ canvasConfig = configData['canvas']
 financeBtcConfig = configData['financeBTC']
 financeEthConfig = configData['financeETH']
 trashConfig = configData['trash']
+jokesConfig = configData['jokes']
+
+def updateWeatherWidget(w_wdg: weather.Weather) -> None:
+    w_wdg.fetch_weather_actual()
+    w_wdg.fetch_weather_forecast()
+    w_wdg.convert_forecast_to_dataframe()
+    w_wdg.summarize_weather_forecast()
+    w_wdg.print_weather_forecast(6) #6 days forecast
+
+def updateFinanceWidget(f_wdg: financeChart.FinanceChart) -> None:
+    f_wdg.fetch_finance_data()
+    f_wdg.plot_candle_chart()
+
+def updateTrashWidget(t_wdg: trashCalendar.TrashCalendar) -> None:
+    t_wdg.printTrashCalendar()
+
+def updateJokesWidget(j_wdg: jokes.Jokes) -> None:
+    j_wdg.write_random_joke_on_canvas()
 
 def main()->None:
 
@@ -27,50 +48,40 @@ def main()->None:
     except:
         print("Locale konnte nicht gesetzt werden. Wochentage werden möglicherweise nicht korrekt angezeigt.")
     
+    epd = epd7in5_V2.EPD()
+    epd.init()
+    
     db = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
 
     w_width = EDP_WIDTH
     w_height = int(EDP_HEIGHT*0.4)
     #print(f"Weather Canvas: width={w_width}, height={w_height}")
     w = weather.Weather(w_width, w_height, canvasConfig, weatherConfig)
-    w.fetch_weather_actual()
-    #w.fetch_weather_forecast()
-    w.load_weather_data_from_files()
-    w.convert_forecast_to_dataframe()
-    w.summarize_weather_forecast()
-    w.print_weather_forecast(6)
+    updateWeatherWidget(w)
 
     f1_width = int(EDP_WIDTH / 2)
     f1_height = int(EDP_HEIGHT*0.4)
     #print(f"Finance Chart (BTC) Canvas: width={f1_width}, height={f1_height}")
     f1 = financeChart.FinanceChart(f1_width, f1_height, canvasConfig, financeBtcConfig)
-    f1.fetch_finance_data()
-    #f1.load_finance_data_from_file()
-    #f1.print_finance_data()
-    #f1.save_finance_data()
-    f1.plot_candle_chart()
+    updateFinanceWidget(f1)
 
     f2_width = int(EDP_WIDTH / 2)
     f2_height = int(EDP_HEIGHT*0.4)
     #print(f"Finance Chart (ETH) Canvas: width={f2_width}, height={f2_height}")
     f2 = financeChart.FinanceChart(f2_width, f2_height, canvasConfig, financeEthConfig)
-    f2.fetch_finance_data()
-    #f2.load_finance_data_from_file()
-    #f2.print_finance_data()
-    #f2.save_finance_data()
-    f2.plot_candle_chart()
+    updateFinanceWidget(f2)
 
     t_width = int(EDP_WIDTH * 0.5)
     t_height = int(EDP_HEIGHT*0.2)
     #print(f"Trash Calendar Canvas: width={t_width}, height={t_height}")
     t = trashCalendar.TrashCalendar(t_width, t_height, canvasConfig, trashConfig)
-    t.printTrashCalendar()
+    updateTrashWidget(t)
 
     j_width = int(EDP_WIDTH * 0.5)
     j_height = int(EDP_HEIGHT*0.2)
     #print(f"Joke Canvas: width={j_width}, height={j_height}")
-    j = jokes.Jokes(j_width, j_height, canvasConfig)
-    j.write_joke_on_canvas(0)
+    j = jokes.Jokes(j_width, j_height, canvasConfig, jokesConfig)
+    updateJokesWidget(j)
 
     db.addImage(w.canvas.img, (0,0))
     

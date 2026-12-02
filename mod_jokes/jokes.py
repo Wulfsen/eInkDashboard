@@ -4,20 +4,14 @@ import pandas as pd
 import random
 from canvas import canvas
 
-JOKE_FILE = "jokes.csv"
-
 class Jokes:
-    def __init__(self, width: int, height: int, canvasConfig: dict) -> None:
-        self.filePath = os.getcwd()+"/mod_jokes/"+JOKE_FILE
+    def __init__(self, width: int, height: int, canvasConfig: dict, jokesConfig: dict) -> None:
+        self.filePath = os.getcwd()+"/mod_jokes/"+jokesConfig["fileName"]
         self.df_jokes = pd.read_csv(self.filePath)
         self.rdIdx = -1
         self.maxIdx = len(self.df_jokes.index)-1
         self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="grey")
-        #self.load_Fonts()
-
-    def load_Fonts(self) -> None:
-        os_filePath = os.getcwd()
-        self.canvas.addTTF("RobotoLight12", os_filePath+"/fonts/Roboto-Light.ttf", 12)
+        self.replaceStrDict = jokesConfig.get("replaceStrDict", {})
 
     def update_RdIdx(self) -> None:
         self.rdIdx = random.randint(0, self.maxIdx)
@@ -44,22 +38,15 @@ class Jokes:
     def update_jokeFile(self) -> None:
         self.df_jokes.to_csv(self.filePath, index=False)
     
+    def write_random_joke_on_canvas(self) -> None:
+        self.update_RdIdx()
+        self.write_joke_on_canvas(self.rdIdx)
+        self.increase_counter(self.rdIdx)
+        self.update_jokeFile()
+    
     def write_joke_on_canvas(self, idx: int) -> None:
         joke = self.get_joke(idx)
-        replaceStrDict = {
-            " — ": "\n-\n",
-            " —": "\n-",
-            "— ": "-\n"
-            }
+
         position = self.canvas.width/2, self.canvas.height/2
         width = self.canvas.width - 2 * self.canvas.margins
-        self.canvas.addMultilineText(txt=joke, ft="body", fillColor="black", position=position, width=width, replaceStr=replaceStrDict, anc="mm")
-    
-    # fr = canvas.Canvas(200, 100, bgcolor="white")
-
-    # filePath = os.getcwd()+"/fonts/Roboto-Light.ttf"
-    # fr.addTTF("RobotoLight10", filePath, 10)
-    # fr.addMultilineText(10, 10, "Das ist ein Test!", "RobotoLight10", "black")
-
-    # fr.showImage()
-    # fr.saveImage("test.png")
+        self.canvas.addMultilineText(txt=joke, ft="body", fillColor="black", position=position, width=width, replaceStr=self.replaceStrDict, anc="mm")

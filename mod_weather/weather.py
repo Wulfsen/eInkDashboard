@@ -4,6 +4,7 @@ import json
 import pandas as pd
 from PIL import ImageFont
 from datetime import datetime, timezone 
+import zoneinfo
 from canvas import canvas
 
 
@@ -126,7 +127,6 @@ class Weather:
             i += 1
         self.weather_forecast_df_summary['min_temp'] = min_temp_list
         self.weather_forecast_df_summary['max_temp'] = max_temp_list
-        #print(self.weather_forecast_df_summary)
 
     def degreesToTextDesc(self, deg):
         if deg > 337.5: return "Nord"
@@ -166,7 +166,8 @@ class Weather:
         
         unix_ts = self.weather_actual['dt']
         dt = datetime.fromtimestamp(unix_ts, tz=timezone.utc)
-        text = "Aktualisiert: " + dt.strftime("%d.%m.%Y %H:%M")
+        dtBerlin = dt.astimezone(zoneinfo.ZoneInfo("Europe/Berlin"))
+        text = "Aktualisiert: " + dtBerlin.strftime("%d.%m.%Y %H:%M")
         self.canvas.addText(txt=text, ft="body", fillColor="black", position=(
             self.canvas.width - margins - self.canvas.getStrLength(text, "body"), y))
 
@@ -197,6 +198,7 @@ class Weather:
         i = 0
         while i < nDays:
             id = self.weather_forecast_df_summary.loc[i, 'id']
+            print(f"Weather ID: {id}")
             text = self.iconMap.get(str(id))
             tmpWidth = self.canvas.getStrLength(text, "icons")
             x = margins + secWidth * i + (secWidth - tmpWidth) / 2

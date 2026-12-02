@@ -93,9 +93,6 @@ class FinanceChart:
         
         diaWidth = self.canvas.width - x - margins
         candleWidth = diaWidth // len(self.df_finData) - cdlSpace
-        print(f"diaWidth: {diaWidth}, candleWidth: {candleWidth}")
-        xmax = (cdlSpace + candleWidth) * (len(self.df_finData) - 1)
-        print(f"diaWidth: {diaWidth}, candleWidth: {candleWidth}, xmax: {xmax}")
 
         i=0
         x0 = x + cdlSpace
