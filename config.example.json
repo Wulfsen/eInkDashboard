@@ -1,0 +1,56 @@
+{
+    "weather": {
+        "api_key": "yourKey",
+        "latitude": "yourLatitude",
+        "longitude": "yourLongitude",
+        "units": "metric"
+    },
+    "canvas": {
+        "size_header": 24,
+        "size_subheader": 16,
+        "size_body": 14,
+        "font_header": "Roboto-Bold.ttf",
+        "font_subheader": "Roboto-Regular.ttf",
+        "font_subheader_bold": "Roboto-Bold.ttf",
+        "font_body": "Roboto-Regular.ttf"    
+    },
+    "jokes": {
+        "fileName": "jokes.csv",
+        "replaceStrDict": {
+            " — ": "\n-\n",
+            " —": "\n-",
+            "— ": "-\n"
+            }
+    },
+    "financeBTC": {
+        "title": "Bitcoin",
+        "ticker": "BTC-USD",
+        "period": 32,
+        "interval": "1d",
+        "candleMargin": 2
+    },
+    "financeETH": {
+        "title": "Ethereum",
+        "ticker": "ETH-USD",
+        "period": 33,
+        "interval": "1d",
+        "candleMargin": 2
+    },
+    "trash": {
+        "iconList": {
+            "bio": "Biomuell.png",
+            "paper": "Altpapier.png",
+            "garbage": "Restmuell.png",
+            "recycling": "GelberSack.png",
+            "error": "Error.png"
+        },
+        "calendar": "Abfuhrtermine.ics",
+        "eventsToShow": 3,
+        "identifier": {
+            "bio": "bio",
+            "papier": "paper",
+            "rest": "garbage",
+            "gelb": "recycling"
+        }
+    }
+}
