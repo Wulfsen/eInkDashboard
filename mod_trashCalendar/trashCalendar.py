@@ -7,7 +7,7 @@ from canvas import canvas
 
 class TrashCalendar:
     def __init__(self, width: int, height: int, canvasConfig: dict, trashConfig: dict) -> None:
-        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="grey")
+        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="white")
         self.trashConfig = trashConfig
         self.iconFolderPath: str = os.getcwd() + "/mod_trashCalendar/icons/"
         self.trashEvents: list = self.importICSfile(os.getcwd() + "/" + trashConfig['calendar'])

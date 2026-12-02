@@ -6,7 +6,7 @@ from canvas import canvas
 
 class FinanceChart:
     def __init__(self, width: int, height: int, canvasConfig:dict, financeConfig:dict) -> None:
-        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="grey")
+        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="white")
         self.ticker = financeConfig['ticker']
         self.period = financeConfig['period']
         self.interval = financeConfig['interval']

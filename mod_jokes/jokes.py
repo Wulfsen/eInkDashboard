@@ -10,7 +10,7 @@ class Jokes:
         self.df_jokes = pd.read_csv(self.filePath)
         self.rdIdx = -1
         self.maxIdx = len(self.df_jokes.index)-1
-        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="grey")
+        self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="white")
         self.replaceStrDict = jokesConfig.get("replaceStrDict", {})
 
     def update_RdIdx(self) -> None:
