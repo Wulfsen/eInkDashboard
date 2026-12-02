@@ -1,8 +1,9 @@
 import os
 import json
 import locale
+import time
 
-#from waveshare_lib import epd7in5_V2
+from waveshare_lib import epd7in5_V2
 
 from mod_jokes import jokes
 from mod_weather import weather
@@ -48,10 +49,11 @@ def main()->None:
     except:
         print("Locale konnte nicht gesetzt werden. Wochentage werden möglicherweise nicht korrekt angezeigt.")
     
-    #epd = epd7in5_V2.EPD()
-    #epd.init()
+    epd = epd7in5_V2.EPD()
+    epd.init()
     
-    db = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
+    db_black = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
+    db_red = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
 
     w_width = EDP_WIDTH
     w_height = int(EDP_HEIGHT*0.4)
@@ -83,19 +85,24 @@ def main()->None:
     j = jokes.Jokes(j_width, j_height, canvasConfig, jokesConfig)
     updateJokesWidget(j)
 
-    db.addImage(w.canvas.img, (0,0))
+    db_black.addImage(w.canvas.img, (0,0))
     
-    db.addImage(f2.canvas.img, (f1_width,w_height))
-    db.addImage(f1.canvas.img, (0,w_height))
+    db_black.addImage(f2.canvas.img, (f1_width,w_height))
+    db_black.addImage(f1.canvas.img, (0,w_height))
     
-    db.addImage(t.canvas.img, (0,w_height+f1_height))
-    db.addImage(j.canvas.img, (f1_width,w_height+f1_height))
+    db_black.addImage(t.canvas.img, (0,w_height+f1_height))
+    db_black.addImage(j.canvas.img, (f1_width,w_height+f1_height))
     
-    db.draw.line([(0,w_height),(EDP_WIDTH,w_height)], fill="black", width=1)    
-    db.draw.line([(f1_width,w_height),(f1_width,w_height+f1_height)], fill="black", width=1)
-    db.draw.line([(0,w_height+f1_height),(EDP_WIDTH,w_height+f1_height)], fill="black", width=1)
-    db.draw.line([(t_width,w_height+f1_height),(t_width,EDP_HEIGHT)], fill="black", width=1)
-    db.saveImage("black.bmp")
+    db_black.draw.line([(0,w_height),(EDP_WIDTH,w_height)], fill="black", width=1)    
+    db_black.draw.line([(f1_width,w_height),(f1_width,w_height+f1_height)], fill="black", width=1)
+    db_black.draw.line([(0,w_height+f1_height),(EDP_WIDTH,w_height+f1_height)], fill="black", width=1)
+    db_black.draw.line([(t_width,w_height+f1_height),(t_width,EDP_HEIGHT)], fill="black", width=1)
+    #db_black.saveImage("black.bmp")
+
+    epd.display(epd.getbuffer(db_black.img), epd.getbuffer(db_red.img))
+    time.sleep(2)
+
+    epd.sleep()
 
 if __name__ == '__main__':
     main()
