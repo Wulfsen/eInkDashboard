@@ -70,6 +70,7 @@ class TrashCalendar:
         text : str = ""
         needsHighlight : bool = False
         textColor : str = "black"
+        textFont : str = "body"
 
         text = "Müll"
         if not self.isRed: self.canvas.addText(txt=text, ft="header", fillColor="black", position=(x, y))
@@ -83,6 +84,7 @@ class TrashCalendar:
                 break
             #print events and set nextEvent to first event that is in the future
             if event[0] > now and counter < self.trashConfig['eventsToShow']:
+                textFont = "body"
                 needsHighlight = False
                 if not updatedNextEvent: #ensures nextEvent is the first event that is in the future, not the last one
                     self.nextEventDt = event[0]
@@ -98,6 +100,7 @@ class TrashCalendar:
 
                 if self.isRed and needsHighlight:
                     textColor = "red"
+                    textFont = "body_bold"
                 elif self.isRed and not needsHighlight:
                     textColor = "white" #invisible text, will not be printed
                 elif not self.isRed and needsHighlight:
@@ -105,8 +108,8 @@ class TrashCalendar:
                 else:
                     textColor = "black"
 
-                self.canvas.addText(txt=text, ft="body", fillColor=textColor, position=(x, y))
+                self.canvas.addText(txt=text, ft=textFont, fillColor=textColor, position=(x, y))
                 
-                y = y + self.canvas.getStrHeight("body")
+                y = y + self.canvas.getStrHeight(textFont)
                 
                 counter += 1

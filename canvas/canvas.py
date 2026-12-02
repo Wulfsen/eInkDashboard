@@ -27,6 +27,7 @@ class Canvas:
         self.addTTF(name="subheader", filePath=path + fontConfig['font_subheader'], size=fontConfig['size_subheader'])
         self.addTTF(name="subheader_bold", filePath=path + fontConfig['font_subheader_bold'], size=fontConfig['size_subheader'])
         self.addTTF(name="body", filePath=path + fontConfig['font_body'], size=fontConfig['size_body'])
+        self.addTTF(name="body_bold", filePath=path + fontConfig['font_body_bold'], size=fontConfig['size_body'])
     
     def getStrLength(self, text: str, fontName: str) -> int:
         font = self.fonts[fontName]
