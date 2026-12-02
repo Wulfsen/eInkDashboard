@@ -3,7 +3,7 @@ import json
 import locale
 import time
 
-#from waveshare_lib import epd7in5b_V2
+from waveshare_lib import epd7in5b_V2
 
 from mod_jokes import jokes
 from mod_weather import weather
@@ -49,8 +49,8 @@ def main()->None:
     except:
         print("Locale konnte nicht gesetzt werden. Wochentage werden möglicherweise nicht korrekt angezeigt.")
     
-    #epd = epd7in5b_V2.EPD()
-    #epd.init()
+    epd = epd7in5b_V2.EPD()
+    epd.init()
     
     db_black = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
     db_red = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
@@ -102,10 +102,10 @@ def main()->None:
     db_black.saveImage("black.bmp")
     db_red.saveImage("red.bmp")
 
-    #epd.display(epd.getbuffer(db_black.img), epd.getbuffer(db_red.img))
-    #time.sleep(2)
+    epd.display(epd.getbuffer(db_black.img), epd.getbuffer(db_red.img))
+    time.sleep(2)
 
-    #epd.sleep()
+    epd.sleep()
 
 if __name__ == '__main__':
     main()
