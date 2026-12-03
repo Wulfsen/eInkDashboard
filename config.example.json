@@ -12,7 +12,8 @@
         "font_header": "Roboto-Bold.ttf",
         "font_subheader": "Roboto-Regular.ttf",
         "font_subheader_bold": "Roboto-Bold.ttf",
-        "font_body": "Roboto-Regular.ttf"    
+        "font_body": "Roboto-Regular.ttf",
+        "font_body_bold": "Roboto-Bold.ttf"
     },
     "jokes": {
         "fileName": "jokes.csv",
