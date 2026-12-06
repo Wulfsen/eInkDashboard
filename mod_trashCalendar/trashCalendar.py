@@ -45,7 +45,8 @@ class TrashCalendar:
                 if dtstart.tzinfo is None:
                     dtstart = dtstart.replace(tzinfo=timezone.utc)
 
-                dtstart = dtstart.replace(hour=14, minute=0, second=0, microsecond=0)
+                h = self.trashConfig.get('altertTimeHours', 14) #default to 14 if not set
+                dtstart = dtstart.replace(hour=h, minute=0, second=0, microsecond=0)
                 
                 text = component.get('summary')
                 idxOpenBracket = text.find("(")
