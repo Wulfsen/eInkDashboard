@@ -54,7 +54,6 @@ def main()->None:
         print("Locale konnte nicht gesetzt werden. Wochentage werden möglicherweise nicht korrekt angezeigt.")
     
     epd = epd7in5b_V2.EPD()
-    epd.init()
     
     db_black = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
     db_red = canvas.Canvas(EDP_WIDTH, EDP_HEIGHT, canvasConfig, margins=10, bgcolor="white")
@@ -110,6 +109,7 @@ def main()->None:
         #db_black.saveImage("black.bmp")
         #db_red.saveImage("red.bmp")
 
+        epd.init()
         epd.display(epd.getbuffer(db_black.img), epd.getbuffer(db_red.img))
         time.sleep(2)
 

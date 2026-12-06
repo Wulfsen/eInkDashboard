@@ -45,6 +45,8 @@ class TrashCalendar:
                 if dtstart.tzinfo is None:
                     dtstart = dtstart.replace(tzinfo=timezone.utc)
 
+                dtstart = dtstart.replace(hour=14, minute=0, second=0, microsecond=0)
+                
                 text = component.get('summary')
                 idxOpenBracket = text.find("(")
                 idxCloseBracket = text.find(")")
@@ -83,19 +85,21 @@ class TrashCalendar:
             if counter >= self.trashConfig['eventsToShow']:
                 break
             #print events and set nextEvent to first event that is in the future
-            if event[0] > now and counter < self.trashConfig['eventsToShow']:
+            if event[0] >= now and counter < self.trashConfig['eventsToShow']:
                 textFont = "body"
                 needsHighlight = False
                 if not updatedNextEvent: #ensures nextEvent is the first event that is in the future, not the last one
                     self.nextEventDt = event[0]
                     self.nextEventText = event[1]
-                    updatedNextEvent = True
+                    
                     needsHighlight = self.nextEventDt < now + timedelta(hours=24)
                     if self.isRed and needsHighlight:
                         self.setIcon("red")
                     elif not self.isRed and not needsHighlight:
                         self.setIcon("black")
-                
+                    
+                    updatedNextEvent = True
+
                 text = f"{event[0].strftime('%a %d.%m.%Y')} - {event[1]}"
 
                 if self.isRed and needsHighlight:
