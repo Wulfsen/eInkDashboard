@@ -111,11 +111,11 @@ def main()->None:
 
         epd.init()
         epd.display(epd.getbuffer(db_black.img), epd.getbuffer(db_red.img))
-        time.sleep(2)
+        time.sleep(5)
 
         epd.sleep()
 
-        time.sleep(30) #update every 2 hours
+        time.sleep(2*60*60) #update every 2 hours
 
 if __name__ == '__main__':
     main()
