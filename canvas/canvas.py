@@ -93,10 +93,10 @@ class Canvas:
 
         txt = self.wrap_text_by_pixels(txt, tempFont, width)
         
-        print(replaceStr)
+        #print(replaceStr)
         if replaceStr:
             for key, value in replaceStr.items():
-                print(f"Replacing '{key}' with '{value}' in text.")
+                #print(f"Replacing '{key}' with '{value}' in text.")
                 txt = txt.replace(key, value)
 
         self.draw.multiline_text(position, txt, font=tempFont, fill=fillColor, align=align, anchor=anc)

@@ -198,7 +198,7 @@ class Weather:
         i = 0
         while i < nDays:
             id = self.weather_forecast_df_summary.loc[i, 'id']
-            print(f"Weather ID: {id}")
+            #print(f"Weather ID: {id}")
             text = self.iconMap.get(str(id))
             tmpWidth = self.canvas.getStrLength(text, "icons")
             x = margins + secWidth * i + (secWidth - tmpWidth) / 2

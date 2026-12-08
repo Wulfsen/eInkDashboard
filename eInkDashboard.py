@@ -115,7 +115,7 @@ def main()->None:
 
         epd.sleep()
 
-        time.sleep(2*60*60) #update every 2 hours
+        time.sleep(30) #update every 2 hours
 
 if __name__ == '__main__':
     main()

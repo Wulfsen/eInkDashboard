@@ -52,6 +52,7 @@
             "papier": "paper",
             "rest": "garbage",
             "gelb": "recycling"
-        }
+        },
+        "alertTimeHours": 14
     }
 }
