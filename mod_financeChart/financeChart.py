@@ -96,7 +96,7 @@ class FinanceChart:
 
         i=0
         x0 = x + cdlSpace
-        print("length of self.df_finData):", len(self.df_finData))
+        #print("length of self.df_finData):", len(self.df_finData))
         while i < len(self.df_finData):
             open = self.df_finData['Open'].iloc[i]
             close = self.df_finData['Close'].iloc[i]

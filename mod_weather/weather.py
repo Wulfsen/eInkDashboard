@@ -168,6 +168,7 @@ class Weather:
         dt = datetime.fromtimestamp(unix_ts, tz=timezone.utc)
         dtBerlin = dt.astimezone(zoneinfo.ZoneInfo("Europe/Berlin"))
         text = "Aktualisiert: " + dtBerlin.strftime("%d.%m.%Y %H:%M")
+        print(text)
         self.canvas.addText(txt=text, ft="body", fillColor="black", position=(
             self.canvas.width - margins - self.canvas.getStrLength(text, "body"), y))
 
