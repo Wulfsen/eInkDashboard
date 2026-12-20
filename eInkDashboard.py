@@ -2,7 +2,7 @@ import os
 import json
 import locale
 import time
-import datetime
+from datetime import datetime
 
 from waveshare_lib import epd7in5b_V2
 

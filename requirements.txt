@@ -4,5 +4,4 @@ Pillow
 icalendar
 yfinance
 gpiozero
-unicodedata
 spidev; sys_platform == "linux"
