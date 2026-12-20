@@ -2,6 +2,7 @@ import os
 import json
 import locale
 import time
+import datetime
 
 from waveshare_lib import epd7in5b_V2
 
@@ -42,9 +43,22 @@ def updateTrashWidget(t_wdg: trashCalendar.TrashCalendar) -> None:
     t_wdg.canvas.eraseCanvas()
     t_wdg.printTrashCalendar()
 
-def updateJokesWidget(j_wdg: jokes.Jokes) -> None:
-    j_wdg.canvas.eraseCanvas()
-    j_wdg.write_random_joke_on_canvas()
+def is_in_hour_window(hour: int, currentHr: int, intervalHrs: float) -> bool:
+    distance = (hour - currentHr) % 24
+    if distance > 12:
+        distance = 24 - distance
+    return distance <= intervalHrs / 2
+
+def updateJokesWidget(j_wdg: jokes.Jokes, newJokesAt: list, updateIntervalHrs: int) -> None:
+    currentHr = datetime.now().hour
+
+    for hour in newJokesAt:
+        if is_in_hour_window(hour, currentHr, updateIntervalHrs):
+            j_wdg.canvas.eraseCanvas()
+            j_wdg.write_random_joke_on_canvas()
+            return
+    #j_wdg.canvas.eraseCanvas()
+    #j_wdg.write_random_joke_on_canvas()
 
 def main()->None:
 
@@ -52,6 +66,9 @@ def main()->None:
         locale.setlocale(locale.LC_TIME, 'de_DE.UTF-8')
     except:
         print("Locale konnte nicht gesetzt werden. Wochentage werden möglicherweise nicht korrekt angezeigt.")
+    
+    os.environ["TZ"] = "Europe/Berlin"
+    time.tzset()
     
     epd = epd7in5b_V2.EPD()
     
@@ -90,7 +107,7 @@ def main()->None:
         updateFinanceWidget(f2)
         updateTrashWidget(t)
         updateTrashWidget(t_red)
-        updateJokesWidget(j)
+        updateJokesWidget(j, jokesConfig["newJokesAt"], canvasConfig["update_interval_hrs"])
 
         db_black.addImage(w.canvas.img, (0,0))
         
@@ -115,7 +132,7 @@ def main()->None:
 
         epd.sleep()
 
-        time.sleep(2*60*60) #update every 2 hours
+        time.sleep(canvasConfig["update_interval_hrs"] * 60 * 60) #update every 2 hours
 
 if __name__ == '__main__':
     main()
