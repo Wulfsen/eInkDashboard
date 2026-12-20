@@ -1,17 +1,39 @@
 import os
+import unicodedata
 
 import pandas as pd
 import random
 from canvas import canvas
 
+
+def normalize_dashes(text: str) -> str:
+    if not isinstance(text, str):
+        return text
+
+    normalized = []
+    for char in text:
+        if char == "\u00ad":
+            continue
+        if unicodedata.category(char) == "Pd" or char == "\u2212":
+            normalized.append("\u2014")
+        else:
+            normalized.append(char)
+    return "".join(normalized)
+
+
 class Jokes:
     def __init__(self, width: int, height: int, canvasConfig: dict, jokesConfig: dict) -> None:
         self.filePath = os.getcwd()+"/mod_jokes/"+jokesConfig["fileName"]
         self.df_jokes = pd.read_csv(self.filePath)
+        self.df_jokes["Joke"] = self.df_jokes["Joke"].map(normalize_dashes)
         self.rdIdx = -1
         self.maxIdx = len(self.df_jokes.index)-1
         self.canvas = canvas.Canvas(width, height, canvasConfig, margins=10, bgcolor="white")
-        self.replaceStrDict = jokesConfig.get("replaceStrDict", {})
+        replace_str_dict = jokesConfig.get("replaceStrDict", {})
+        self.replaceStrDict = {
+            normalize_dashes(key): value
+            for key, value in replace_str_dict.items()
+        }
 
     def update_RdIdx(self) -> None:
         self.rdIdx = random.randint(0, self.maxIdx)
