@@ -23,11 +23,23 @@ class FinanceChart:
                          start=start.strftime('%Y-%m-%d'),
                          end=end.strftime('%Y-%m-%d'),
                         interval=self.interval)
-        
-        self.df_finData['Open'] = df['Open'].iloc[:, 0].values
-        self.df_finData['Close'] = df['Close'].iloc[:, 0].values
-        self.df_finData['High'] = df['High'].iloc[:, 0].values
-        self.df_finData['Low'] = df['Low'].iloc[:, 0].values
+
+        if df.empty:
+            raise RuntimeError(f"No finance data returned for ticker {self.ticker}")
+
+        def first_column(column: str):
+            values = df[column]
+            if isinstance(values, pd.DataFrame):
+                values = values.iloc[:, 0]
+            return values.to_numpy()
+
+        # Create a fresh frame for every update. Reusing the previous frame can
+        # leave an old index length and cause 32-versus-33 length mismatches.
+        self.df_finData = pd.DataFrame(index=df.index)
+        self.df_finData['Open'] = first_column('Open')
+        self.df_finData['Close'] = first_column('Close')
+        self.df_finData['High'] = first_column('High')
+        self.df_finData['Low'] = first_column('Low')
         self.df_finData['Date'] = df.index
 
     def print_finance_data(self) -> None:
