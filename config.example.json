@@ -13,10 +13,12 @@
         "font_subheader": "Roboto-Regular.ttf",
         "font_subheader_bold": "Roboto-Bold.ttf",
         "font_body": "Roboto-Regular.ttf",
-        "font_body_bold": "Roboto-Bold.ttf"
+        "font_body_bold": "Roboto-Bold.ttf",
+        "update_interval_hrs": 4
     },
     "jokes": {
         "fileName": "jokes.csv",
+        "newJokesAt": [1],
         "replaceStrDict": {
             " — ": "\n-\n",
             " —": "\n-",
